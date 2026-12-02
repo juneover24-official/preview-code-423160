@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "320106996",
-  "updated_at": "2026-12-02T04:32:06+00:00",
+  "updated_at": "2026-12-02T04:32:31+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の熊喵甜品站",
@@ -12,17 +12,17 @@
     },
     {
       "name": "Xx睡不醒の熊喵甜品站",
-      "file": "Xx睡不醒の熊喵甜品站闷.bdi",
-      "thumb": "Xx睡不醒の熊喵甜品站闷.bdi_py_26_light_thumb.png",
-      "full": "Xx睡不醒の熊喵甜品站闷.bdi_py_26_light_thumb.png",
-      "file_id": "2a3660531684f89f5dd4c3bb39eb543b"
-    },
-    {
-      "name": "Xx睡不醒の熊喵甜品站",
       "file": "Xx睡不醒の熊喵甜品站脆.bdi",
       "thumb": "Xx睡不醒の熊喵甜品站脆.bdi_py_26_light_thumb.png",
       "full": "Xx睡不醒の熊喵甜品站脆.bdi_py_26_light_thumb.png",
       "file_id": "810ec11249a7af6ea45f30d6d3f576fa"
+    },
+    {
+      "name": "Xx睡不醒の熊喵甜品站",
+      "file": "Xx睡不醒の熊喵甜品站闷.bdi",
+      "thumb": "Xx睡不醒の熊喵甜品站闷.bdi_py_26_light_thumb.png",
+      "full": "Xx睡不醒の熊喵甜品站闷.bdi_py_26_light_thumb.png",
+      "file_id": "2a3660531684f89f5dd4c3bb39eb543b"
     }
   ]
 }
