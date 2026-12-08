@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "320106996",
-  "updated_at": "2026-12-08T05:24:34+00:00",
+  "updated_at": "2026-12-08T05:25:23+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の熊喵甜品站",
@@ -79,6 +79,13 @@
       "thumb": "Xx睡不醒の暖池小客闷.bds_py_26_light_thumb.png",
       "full": "Xx睡不醒の暖池小客闷.bds_py_26_light_thumb.png",
       "file_id": "da724584d966fa0d900bbfa96da96a47"
+    },
+    {
+      "name": "Xx睡不醒の暖池小客",
+      "file": "Xx睡不醒の暖池小客闷.bdi",
+      "thumb": "Xx睡不醒の暖池小客闷.bdi_py_26_light_thumb.png",
+      "full": "Xx睡不醒の暖池小客闷.bdi_py_26_light_thumb.png",
+      "file_id": "0bff49bb0f3251d1e9557d4bf0957a2a"
     }
   ]
 }
