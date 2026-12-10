@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "320106996",
-  "updated_at": "2026-12-10T06:19:13+00:00",
+  "updated_at": "2026-12-10T06:21:00+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の熊喵甜品站",
@@ -96,17 +96,17 @@
     },
     {
       "name": "Xx睡不醒の小熊也有涂鸦本",
-      "file": "Xx睡不醒の小熊也有涂鸦本-无背景.bdi",
-      "thumb": "Xx睡不醒の小熊也有涂鸦本-无背景.bdi_py_26_light_thumb.png",
-      "full": "Xx睡不醒の小熊也有涂鸦本-无背景.bdi_py_26_light_thumb.png",
-      "file_id": "5a3d5f38d1d4f435349a3a2b4050ffd7"
-    },
-    {
-      "name": "Xx睡不醒の小熊也有涂鸦本",
       "file": "Xx睡不醒の小熊也有涂鸦本.bdi",
       "thumb": "Xx睡不醒の小熊也有涂鸦本.bdi_py_26_light_thumb.png",
       "full": "Xx睡不醒の小熊也有涂鸦本.bdi_py_26_light_thumb.png",
       "file_id": "d242bf5d1653c5842608995574ddf661"
+    },
+    {
+      "name": "Xx睡不醒の小熊也有涂鸦本",
+      "file": "Xx睡不醒の小熊也有涂鸦本-无背景.bdi",
+      "thumb": "Xx睡不醒の小熊也有涂鸦本-无背景.bdi_py_26_light_thumb.png",
+      "full": "Xx睡不醒の小熊也有涂鸦本-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "5a3d5f38d1d4f435349a3a2b4050ffd7"
     }
   ]
 }
