@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "320106996",
-  "updated_at": "2026-12-10T06:15:16+00:00",
+  "updated_at": "2026-12-10T06:16:18+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の熊喵甜品站",
@@ -100,6 +100,13 @@
       "thumb": "Xx睡不醒の小熊也有涂鸦本.bdi_py_26_light_thumb.png",
       "full": "Xx睡不醒の小熊也有涂鸦本.bdi_py_26_light_thumb.png",
       "file_id": "d242bf5d1653c5842608995574ddf661"
+    },
+    {
+      "name": "Xx睡不醒の小熊也有涂鸦本",
+      "file": "Xx睡不醒の小熊也有涂鸦本.bds",
+      "thumb": "Xx睡不醒の小熊也有涂鸦本.bds_py_26_light_thumb.png",
+      "full": "Xx睡不醒の小熊也有涂鸦本.bds_py_26_light_thumb.png",
+      "file_id": "c19a9e042272bc156e58e3f497d64dd3"
     }
   ]
 }
