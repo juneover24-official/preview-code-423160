@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "320106996",
-  "updated_at": "2026-12-20T08:14:23+00:00",
+  "updated_at": "2026-12-20T08:14:37+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の熊喵甜品站",
@@ -152,17 +152,17 @@
     },
     {
       "name": "Xx睡不醒の牙科小天使",
-      "file": "Xx睡不醒の牙科小天使脆.bdi",
-      "thumb": "Xx睡不醒の牙科小天使脆.bdi_py_26_light_thumb.png",
-      "full": "Xx睡不醒の牙科小天使脆.bdi_py_26_light_thumb.png",
-      "file_id": "68c60f2f6b31c65bc959bc76b2125d7b"
-    },
-    {
-      "name": "Xx睡不醒の牙科小天使",
       "file": "Xx睡不醒の牙科小天使闷.bdi",
       "thumb": "Xx睡不醒の牙科小天使闷.bdi_py_26_light_thumb.png",
       "full": "Xx睡不醒の牙科小天使闷.bdi_py_26_light_thumb.png",
       "file_id": "73d057e6f44e144f98e8436cbec2de44"
+    },
+    {
+      "name": "Xx睡不醒の牙科小天使",
+      "file": "Xx睡不醒の牙科小天使脆.bdi",
+      "thumb": "Xx睡不醒の牙科小天使脆.bdi_py_26_light_thumb.png",
+      "full": "Xx睡不醒の牙科小天使脆.bdi_py_26_light_thumb.png",
+      "file_id": "68c60f2f6b31c65bc959bc76b2125d7b"
     }
   ]
 }
