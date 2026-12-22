@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "320106996",
-  "updated_at": "2026-12-22T06:42:41+00:00",
+  "updated_at": "2026-12-22T06:43:28+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の熊喵甜品站",
@@ -180,17 +180,17 @@
     },
     {
       "name": "Xx睡不醒の鼠鼠茶话会",
-      "file": "Xx睡不醒の鼠鼠茶话会无漂浮.bdi",
-      "thumb": "Xx睡不醒の鼠鼠茶话会无漂浮.bdi_py_26_light_thumb.png",
-      "full": "Xx睡不醒の鼠鼠茶话会无漂浮.bdi_py_26_light_thumb.png",
-      "file_id": "392fe85c394a3298dfa9e58acc621ff3"
-    },
-    {
-      "name": "Xx睡不醒の鼠鼠茶话会",
       "file": "Xx睡不醒の鼠鼠茶话会.bdi",
       "thumb": "Xx睡不醒の鼠鼠茶话会.bdi_py_26_light_thumb.png",
       "full": "Xx睡不醒の鼠鼠茶话会.bdi_py_26_light_thumb.png",
       "file_id": "9dc0d6895f072f1247a5f995a110ca26"
+    },
+    {
+      "name": "Xx睡不醒の鼠鼠茶话会",
+      "file": "Xx睡不醒の鼠鼠茶话会无漂浮.bdi",
+      "thumb": "Xx睡不醒の鼠鼠茶话会无漂浮.bdi_py_26_light_thumb.png",
+      "full": "Xx睡不醒の鼠鼠茶话会无漂浮.bdi_py_26_light_thumb.png",
+      "file_id": "392fe85c394a3298dfa9e58acc621ff3"
     }
   ]
 }
