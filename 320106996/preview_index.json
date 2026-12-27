@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "320106996",
-  "updated_at": "2026-12-27T07:22:32+00:00",
+  "updated_at": "2026-12-27T07:22:57+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の熊喵甜品站",
@@ -233,6 +233,13 @@
       "thumb": "Xx睡不醒の一起洗刷刷闷.bdi_py_26_light_thumb.png",
       "full": "Xx睡不醒の一起洗刷刷闷.bdi_py_26_light_thumb.png",
       "file_id": "449672ea1d429b06c2c81b33baa54540"
+    },
+    {
+      "name": "Xx睡不醒の一起洗刷刷",
+      "file": "Xx睡不醒の一起洗刷刷脆.bdi",
+      "thumb": "Xx睡不醒の一起洗刷刷脆.bdi_py_26_light_thumb.png",
+      "full": "Xx睡不醒の一起洗刷刷脆.bdi_py_26_light_thumb.png",
+      "file_id": "86c30cb70efdb85fd9655eddc94b9152"
     }
   ]
 }
