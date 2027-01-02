@@ -1,7 +1,7 @@
 {
   "qq_number": "423160",
   "group_number": "1134709317",
-  "updated_at": "2027-01-02T06:28:27+00:00",
+  "updated_at": "2027-01-02T06:33:15+00:00",
   "skins": [
     {
       "name": "Xx睡不醒の冬日林间暖咖会",
@@ -23,6 +23,13 @@
       "thumb": "Xx睡不醒の冬日林间暖咖会.bdi_py_26_light_thumb.png",
       "full": "Xx睡不醒の冬日林间暖咖会.bdi_py_26_light_thumb.png",
       "file_id": "a4645afa98b44b4d3b085bb6f601c18c"
+    },
+    {
+      "name": "Xx睡不醒の冬日林间暖咖会",
+      "file": "Xx睡不醒の冬日林间暖咖会无漂浮.bds",
+      "thumb": "Xx睡不醒の冬日林间暖咖会无漂浮.bds_py_26_light_thumb.png",
+      "full": "Xx睡不醒の冬日林间暖咖会无漂浮.bds_py_26_light_thumb.png",
+      "file_id": "5b59d43c2130acda96e30c7aea7a3f0c"
     }
   ]
 }
